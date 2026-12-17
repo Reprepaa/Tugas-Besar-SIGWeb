@@ -1,0 +1,374 @@
+<!doctype html>
+<html class="no-js" lang="id">
+
+<head>
+    <meta charset="utf-8">
+
+    <!--====== Title ======-->
+    <title>WebGIS Jalan Tergenang Surabaya Timur</title>
+
+    <meta name="description" content="WebGIS sebaran jalan tergenang dan kawasan rawan banjir Kota Surabaya Timur">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!--====== Favicon Icon ======-->
+    <link rel="shortcut icon" href="assets/images/favicon.png" type="image/png">
+
+    <!--====== Animate CSS ======-->
+    <link rel="stylesheet" href="assets/css/animate.css">
+
+    <!--====== Nice Select CSS ======-->
+    <link rel="stylesheet" href="assets/css/nice-select.css">
+
+    <!--====== Line Icons CSS ======-->
+    <link rel="stylesheet" href="assets/css/LineIcons.2.0.css">
+
+    <!--====== Bootstrap CSS ======-->
+    <link rel="stylesheet" href="assets/css/bootstrap.4.5.2.min.css">
+
+    <!--====== Leaflet CSS ======-->
+    <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
+
+    <!--====== Default CSS ======-->
+    <link rel="stylesheet" href="assets/css/default.css">
+
+    <!--====== Style CSS ======-->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!--====== WebGIS CSS (tambahan untuk peta) ======-->
+    <link rel="stylesheet" href="assets/css/webgis.css">
+
+</head>
+
+<body>
+
+    <!--====== PRELOADER PART START ======-->
+
+    <div class="preloader">
+        <div class="loader">
+            <div class="ytp-spinner">
+                <div class="ytp-spinner-container">
+                    <div class="ytp-spinner-rotator">
+                        <div class="ytp-spinner-left">
+                            <div class="ytp-spinner-circle"></div>
+                        </div>
+                        <div class="ytp-spinner-right">
+                            <div class="ytp-spinner-circle"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--====== PRELOADER PART ENDS ======-->
+
+    <!--====== HEADER PART START ======-->
+
+    <section class="header_area">
+        <div class="header_navbar">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <nav class="navbar navbar-expand-lg">
+                            <a class="navbar-brand" href="index.html">
+                                <img src="assets/images/logo.png" alt="Logo">
+                            </a>
+                            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                                <span class="toggler-icon"></span>
+                                <span class="toggler-icon"></span>
+                                <span class="toggler-icon"></span>
+                            </button>
+
+                            <div class="collapse navbar-collapse sub-menu-bar" id="navbarSupportedContent">
+                                <ul id="nav" class="navbar-nav ml-auto">
+                                    <li class="nav-item active">
+                                        <a class="page-scroll" href="#home">Beranda</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="page-scroll" href="#about">Tentang</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="page-scroll" href="#peta">Peta</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="page-scroll" href="#services">Fitur</a>
+                                    </li>
+                                  
+                                    <li class="nav-item">
+                                        <a class="page-scroll" href="#contact">Kontak</a>
+                                    </li>
+                                </ul>
+                            </div> <!-- navbar collapse -->
+                        </nav> <!-- navbar -->
+                    </div>
+                </div> <!-- row -->
+            </div> <!-- container -->
+        </div> <!-- header navbar -->
+
+        <div id="home" class="header_slider">
+            <div class="single_slider bg_cover d-flex align-items-center" style="background-image: url(assets/images/hero.jpg)">
+                <div class="container">
+                    <div class="row">
+                       <div class="col-lg-10 col-md-14">
+                            <div class="slider_content">
+                                <h2 class="slider_title wow fadeInLeftBig" data-wow-duration="1.3s" data-wow-delay="0.2s">Pantau Genangan,<span>  Pilih Jalan yang Aman</span></h2>
+                                <p class="wow fadeInLeftBig" data-wow-duration="1.3s" data-wow-delay="0.5s">SIGENTA adalah sistem informasi genangan Surabaya Timur. Telusuri ruas jalan yang tergenang dan kawasan rawan banjir di peta interaktif. Saring berdasarkan kecamatan, status, kelas genangan, dan jenis jalan, lalu klik jalan untuk melihat detailnya.</p>
+                                <a href="#peta" class="main-btn page-scroll wow fadeInLeftBig" data-wow-duration="1.3s" data-wow-delay="0.8s">Lihat Peta</a>
+                            </div> <!-- slider content -->
+                        </div>
+                    </div> <!-- row -->
+                </div> <!-- container -->
+            </div> <!-- single slider -->
+        </div> <!-- header slider -->
+    </section>
+
+    <!--====== HEADER PART ENDS ======-->
+
+    <!--====== ABOUT PART START ======-->
+
+    <section id="about" class="about_area pt-130 pb-130">
+        <div class="about_wrapper">
+            <div class="about_image bg_cover" style="background-image: url(assets/images/sbytim.jpg)"></div> <!-- about image -->
+            <div class="container">
+                <div class="row justify-content-end">
+                    <div class="col-lg-6">
+                        <div class="about_content">
+                            <div class="section_title">
+                                <h3 class="title">Tentang <span>SIGENTA</span></h3>
+                                <p>WebGIS ini menampilkan sebaran jalan tergenang dan kawasan rawan banjir di Surabaya Timur. Data jalan disimpan di PostgreSQL/PostGIS dan disajikan lewat GeoServer, lalu ditampilkan di peta interaktif yang bisa difilter berdasarkan kecamatan, status, kelas genangan, dan jenis jalan.</p>
+                            </div> <!-- section title -->
+                            <a href="#peta" class="main-btn page-scroll">Buka Peta</a>
+                        </div> <!-- about content -->
+                        <div class="about_counter d-flex flex-wrap">
+                            <div class="single_counter counter_1 d-flex justify-content-center align-items-center wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.2s">
+                                <div class="counter_wrapper">
+                                    <span class="counter" id="cTotal">9518</span>
+                                    <p>Ruas Jalan</p>
+                                </div> <!-- single wrapper -->
+                            </div> <!-- single counter -->
+
+                            <div class="single_counter counter_2 d-flex justify-content-center align-items-center wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.5s">
+                                <div class="counter_wrapper">
+                                    <span class="counter" id="cTergenang">58</span>
+                                    <p>Ruas Tergenang</p>
+                                </div> <!-- single wrapper -->
+                            </div> <!-- single counter -->
+
+                            <div class="single_counter counter_2 d-flex justify-content-center align-items-center wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.8s">
+                                <div class="counter_wrapper">
+                                    <span class="counter" id="cKec">13</span>
+                                    <p>Kecamatan</p>
+                                </div> <!-- single wrapper -->
+                            </div> <!-- single counter -->
+
+                            <div class="single_counter counter_1 d-flex justify-content-center align-items-center wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="1.1s">
+                                <div class="counter_wrapper">
+                                    <span class="counter" id="cJenis">19</span>
+                                    <p>Jenis Jalan</p>
+                                </div> <!-- single wrapper -->
+                            </div> <!-- single counter -->
+                        </div> <!-- about_counter -->
+                    </div>
+                </div> <!-- row -->
+            </div> <!-- container -->
+        </div> <!-- about wrapper -->
+    </section>
+
+    <!--====== ABOUT PART ENDS ======-->
+
+    <!--====== PETA PART START (memakai gaya destination_area) ======-->
+
+    <section id="peta" class="destination_area pt-130 pb-130">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <div class="section_title text-center pb-25">
+                        <h3 class="title">Peta <span>Interaktif</span></h3>
+                        <p>Pilih filter untuk menampilkan ruas jalan yang sesuai. Klik jalan di peta untuk melihat detailnya.</p>
+                    </div> <!-- section title -->
+                </div>
+            </div> <!-- row -->
+
+            <div class="row">
+                <div class="col-lg-4 col-md-6">
+                    <div class="single_form">
+                        <select id="fKec"><option value="">Semua kecamatan</option></select>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="single_form">
+                        <select id="fStatus"><option value="">Semua status</option></select>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="single_form">
+                        <select id="fKelas"><option value="">Semua kelas genangan</option></select>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="single_form">
+                        <select id="fJenis"><option value="">Semua jenis jalan</option></select>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="single_form">
+                        <input type="text" id="fCari" placeholder="Cari nama jalan">
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="single_form">
+                        <button type="button" id="btnReset" class="main-btn main-btn-2">Atur Ulang Filter</button>
+                    </div>
+                </div>
+            </div> <!-- row -->
+
+            <p id="petaHasil" class="peta_info text-center" aria-live="polite">Memuat data...</p>
+            <p id="petaGalat" class="peta_galat"></p>
+            <div id="map"></div>
+
+        </div> <!-- container -->
+    </section>
+
+    <!--====== PETA PART ENDS ======-->
+
+    <!--====== SERVICES PART START ======-->
+
+    <section id="services" class="services_area pt-120">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <div class="section_title text-center pb-25">
+                        <h3 class="title">Fitur WebGIS</h3>
+                        <p>Apa saja yang bisa kamu lakukan di peta ini.</p>
+                    </div> <!-- section title -->
+                </div>
+            </div> <!-- row -->
+            <div class="row">
+                <div class="col-lg-3 col-sm-6">
+                    <div class="single_service mt-30 text-center wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.2s">
+                        <div class="services_icon">
+                            <i class="lni lni-funnel"></i>
+                        </div>
+                        <div class="services_content">
+                            <h4 class="title">Filter Data</h4>
+                            <p>Saring jalan berdasarkan kecamatan, status, kelas genangan, dan jenis jalan.</p>
+                        </div>
+                    </div> <!-- single service -->
+                </div>
+                <div class="col-lg-3 col-sm-6">
+                    <div class="single_service mt-30 text-center wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.4s">
+                        <div class="services_icon">
+                            <i class="lni lni-search-alt"></i>
+                        </div>
+                        <div class="services_content">
+                            <h4 class="title">Cari Jalan</h4>
+                            <p>Ketik sebagian nama jalan, peta langsung menampilkan ruas yang cocok.</p>
+                        </div>
+                    </div> <!-- single service -->
+                </div>
+                <div class="col-lg-3 col-sm-6">
+                    <div class="single_service mt-30 text-center wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.6s">
+                        <div class="services_icon">
+                            <i class="lni lni-popup"></i>
+                        </div>
+                        <div class="services_content">
+                            <h4 class="title">Popup Informasi</h4>
+                            <p>Klik jalan untuk melihat nama, status, kelas, jenis jalan, dan kecamatannya.</p>
+                        </div>
+                    </div> <!-- single service -->
+                </div>
+                <div class="col-lg-3 col-sm-6">
+                    <div class="single_service mt-30 text-center wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.8s">
+                        <div class="services_icon">
+                            <i class="lni lni-layers"></i>
+                        </div>
+                        <div class="services_content">
+                            <h4 class="title">Layer dan Basemap</h4>
+                            <p>Nyalakan batas kecamatan dan ganti peta dasar ke citra satelit.</p>
+                        </div>
+                    </div> <!-- single service -->
+                </div>
+            </div> <!-- row -->
+        </div> <!-- container -->
+    </section>
+
+    <!--====== FOOTER ======-->
+
+<footer class="sigenta-footer">
+    <div class="container">
+        <div class="footer-main">
+
+            <div class="footer-about">
+                <h3><span>📍</span> SIGENTA</h3>
+                <p class="footer-tagline">Genangan Surabaya Timur</p>
+
+                <h4>Tugas Besar SIGWEB</h4>
+                <p>
+                    Pengembangan Sistem Informasi Geografis
+                    Berbasis Web untuk visualisasi dan pemetaan
+                    sebaran jalan tergenang di wilayah Surabaya Timur.
+                </p>
+            </div>
+
+            <div class="footer-members">
+                <h4>Anggota Kelompok</h4>
+                <ul>
+                    <li>1. Syaqia Maulidiah P. (5016231088)</li>
+                    <li>2. Revalina Santosa (5016231112)</li>
+                    <li>3. Raka Apta Zulfahmi (5016221110)</li>
+                    <li>4. Syahdan Fariduddin B (5016211049)</li>
+                </ul>
+            </div>
+
+            <div class="footer-lecturers">
+                <h4>Dosen Pengampu</h4>
+                <ul>
+                    <li>1. Agung Budi Cahyono, S.T., M.Sc., DEA.</li>
+                    <li>2. Failaqul Haq, S.Kom., M.T.</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 SIGENTA | Tugas Besar SIGWEB</p>
+        </div>
+    </div>
+</footer>
+
+    <a href="#" class="back-to-top"><i class="lni lni-chevron-up"></i></a>
+
+    <!--====== BACK TOP TOP PART ENDS ======-->
+
+    <!--====== Jquery js ======-->
+    <script src="assets/js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="assets/js/vendor/modernizr-3.7.1.min.js"></script>
+
+    <!--====== Bootstrap js ======-->
+    <script src="assets/js/popper.min.js"></script>
+    <script src="assets/js/bootstrap.4.5.2.min.js"></script>
+
+    <!--====== Scrolling Nav js ======-->
+    <script src="assets/js/jquery.easing.min.js"></script>
+    <script src="assets/js/scrolling-nav.js"></script>
+
+    <!--====== Counter Up js ======-->
+    <script src="assets/js/waypoints.min.js"></script>
+    <script src="assets/js/jquery.counterup.min.js"></script>
+
+    <!--====== Nice Select js ======-->
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+
+    <!--====== WOW js ======-->
+    <script src="assets/js/wow.min.js"></script>
+
+    <!--====== Main js ======-->
+    <script src="assets/js/main.js"></script>
+
+    <!--====== Leaflet js + WebGIS js (tambahan) ======-->
+    <script src="assets/vendor/leaflet/leaflet.js"></script>
+    <script src="assets/js/webgis.js"></script>
+
+</body>
+
+</html>

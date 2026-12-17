@@ -1,0 +1,359 @@
+/* Tambahan untuk bagian peta. Warna dan font mengikuti template TraveLand. */
+.peta_info {
+  margin-top: 30px;
+  font-weight: 500;
+  color: #38424D;
+}
+
+.peta_info b {
+  color: #EEC41E;
+}
+
+.peta_galat {
+  display: none;
+  margin-top: 15px;
+  padding: 12px 20px;
+  border: 2px solid #E4405F;
+  border-radius: 25px;
+  color: #E4405F;
+  font-size: 14px;
+}
+
+#map {
+  height: 560px;
+  margin-top: 20px;
+  border-radius: 25px;
+  -webkit-box-shadow: 0px 0px 25px 0px rgba(173, 206, 243, 0.25);
+  box-shadow: 0px 0px 25px 0px rgba(173, 206, 243, 0.25);
+  z-index: 1;
+}
+
+@media (max-width: 767px) {
+  #map {
+    height: 420px;
+  }
+}
+
+.peta_legend {
+  margin-top: 25px;
+  padding: 20px 25px;
+  background-color: #fff;
+  border-top-right-radius: 25px;
+  border-bottom-left-radius: 25px;
+  -webkit-box-shadow: 0px 0px 25px 0px rgba(173, 206, 243, 0.25);
+  box-shadow: 0px 0px 25px 0px rgba(173, 206, 243, 0.25);
+}
+
+.peta_legend h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #38424D;
+  margin-bottom: 10px;
+}
+
+.leaflet-container,
+.leaflet-popup-content {
+  font-family: "Poppins", sans-serif;
+}
+
+.leaflet-popup-content b {
+  color: #38424D;
+}
+
+.leaflet-container a {
+  color: #EEC41E;
+}
+
+.form-message.sukses {
+  color: #38424D;
+}
+/* Logo SIGENTA */
+.navbar-brand img {
+  height: 46px;
+
+}
+.navbar-brand {
+  margin-left: -80px;
+}
+.footer_about img {
+  height: 56px;
+  width: auto;
+}
+.header_navbar .container {
+  max-width: 1400px;
+}
+.single_slider {
+  border-bottom-left-radius: 0;
+}
+.slider_content .slider_title { font-size: 72px; line-height: 1.15; }
+.slider_content p { font-size: 22px; }
+
+@media (max-width: 991px) {
+  .slider_content .slider_title { font-size: 40px; }
+  .slider_content p { font-size: 17px; }
+}
+/* Foto "Tentang": tampil utuh, tanpa lengkung */
+.about_image {
+  border-top-right-radius: 0 !important;
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #fff;
+}
+
+/* Teks "Tentang": geser ke kanan dan lebarkan */
+@media (min-width: 992px) {
+  .about_wrapper .container { max-width: 1400px; }
+  .about_wrapper .col-lg-6 { padding-left: 80px; }
+}
+
+/* =====================================
+   LEGENDA KELAS GENANGAN PADA PETA
+===================================== */
+
+.peta-legend-map {
+    background: rgba(255, 255, 255, 0.96);
+    padding: 16px 20px;
+    border-radius: 14px;
+    box-shadow: 0 3px 18px rgba(0, 0, 0, 0.18);
+    min-width: 185px;
+    font-family: "Poppins", sans-serif;
+}
+
+.peta-legend-map h4 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #38424D;
+    margin: 0 0 12px;
+    padding-bottom: 9px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin: 10px 0;
+    font-size: 12px;
+    font-weight: 500;
+    color: #38424D;
+}
+
+.legend-line {
+    display: inline-block;
+    width: 30px;
+    height: 5px;
+    border-radius: 5px;
+    flex-shrink: 0;
+}
+
+.legend-line.rendah {
+    background: #F4D03F;
+}
+
+.legend-line.sedang {
+    background: #F39C32;
+}
+
+.legend-line.tidak {
+    background: #27AE60;
+}
+
+/* =====================================
+   DROPDOWN FILTER KELAS GENANGAN
+===================================== */
+
+.nice-select {
+    transition: all 0.25s ease;
+}
+
+.nice-select .option {
+    transition: all 0.2s ease;
+    padding-left: 15px;
+}
+
+.nice-select .option[data-value="Rendah"] {
+    color: #B7950B;
+    border-left: 4px solid #F4D03F;
+}
+
+.nice-select .option[data-value="Sedang"] {
+    color: #D97706;
+    border-left: 4px solid #F39C32;
+}
+
+.nice-select .option[data-value="Tidak Tergenang"] {
+    color: #218C50;
+    border-left: 4px solid #27AE60;
+}
+
+.nice-select .option:hover,
+.nice-select .option.focus {
+    background-color: #F5F7FA;
+}
+
+/* Warna pilihan kelas yang sedang aktif */
+
+.nice-select.kelas-rendah {
+    border-color: #F4D03F !important;
+    background-color: #FFFBE8;
+}
+
+.nice-select.kelas-rendah .current {
+    color: #B7950B;
+    font-weight: 600;
+}
+
+.nice-select.kelas-sedang {
+    border-color: #F39C32 !important;
+    background-color: #FFF4E8;
+}
+
+.nice-select.kelas-sedang .current {
+    color: #D97706;
+    font-weight: 600;
+}
+
+.nice-select.kelas-tidak {
+    border-color: #27AE60 !important;
+    background-color: #EAF8EF;
+}
+
+.nice-select.kelas-tidak .current {
+    color: #218C50;
+    font-weight: 600;
+}
+
+/* =====================================
+   RESPONSIVE LEGENDA
+===================================== */
+
+@media (max-width: 767px) {
+    .peta-legend-map {
+        padding: 12px 14px;
+        min-width: 155px;
+    }
+
+    .peta-legend-map h4 {
+        font-size: 12px;
+    }
+
+    .legend-item {
+        font-size: 11px;
+        margin: 8px 0;
+    }
+
+    .legend-line {
+        width: 24px;
+        height: 4px;
+    }
+}
+/* ===== LEGENDA DI DALAM PETA ===== */
+.peta-legend-map {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 12px 16px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    color: #38424D;
+    min-width: 155px;
+}
+
+.peta-legend-map h4 {
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 0 10px;
+    color: #38424D;
+}
+
+.peta-legend-map .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 7px 0;
+}
+
+.peta-legend-map .legend-line {
+    display: inline-block;
+    width: 28px;
+    height: 4px;
+    border-radius: 3px;
+}
+
+.peta-legend-map .legend-line.rendah {
+    background: #F4D03F;
+}
+
+.peta-legend-map .legend-line.sedang {
+    background: #F39C32;
+}
+
+.peta-legend-map .legend-line.tidak {
+    background: #27AE60;
+}
+
+/* ===== WARNA DROPDOWN KELAS ===== */
+.kelas-rendah .current {
+    color: #D4A900 !important;
+}
+
+.kelas-sedang .current {
+    color: #E67E22 !important;
+}
+
+.kelas-tidak .current {
+    color: #27AE60 !important;
+}
+
+/* ===== FORCE STYLE FOOTER SIGENTA ===== */
+
+footer.sigenta-footer {
+    background-color: #17283B !important;
+    color: #ffffff !important;
+    padding: 50px 0 20px !important;
+    margin-top: 50px !important;
+}
+
+footer.sigenta-footer .footer-main {
+    display: grid !important;
+    grid-template-columns: 2fr 1fr 1fr !important;
+    gap: 45px !important;
+    padding-bottom: 35px !important;
+}
+
+footer.sigenta-footer h3 {
+    color: #ffffff !important;
+    font-size: 27px !important;
+    font-weight: 700 !important;
+}
+
+footer.sigenta-footer h4 {
+    color: #F2C629 !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+}
+
+footer.sigenta-footer p,
+footer.sigenta-footer li {
+    color: #CBD5E1 !important;
+    font-size: 13px !important;
+    line-height: 1.8 !important;
+}
+
+footer.sigenta-footer ul {
+    list-style: none !important;
+    padding: 0 !important;
+}
+
+footer.sigenta-footer .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,.15) !important;
+    padding-top: 18px !important;
+    text-align: center !important;
+}
+
+@media (max-width: 767px) {
+    footer.sigenta-footer .footer-main {
+        grid-template-columns: 1fr !important;
+    }
+}
