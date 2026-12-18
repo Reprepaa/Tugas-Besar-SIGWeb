@@ -4,7 +4,7 @@ $(function () {
 
     // ===== KONFIGURASI GEOSERVER =====
     var CFG = {
-        gs: 'http://localhost:8080/geoserver',
+        gs: 'https://impose-brussels-reach-floating.trycloudflare.com',
         ws: 'tubes_sigweb',
         jalan: 'v_jalan_filter',
         kec: 'wilayah',
